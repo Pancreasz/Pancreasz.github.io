@@ -78,7 +78,8 @@
     ['.quote', 'up'],
     ['.solar-bottom > *', 'up'], ['.cogen-flow > *', 'zoom'],
     ['.wh-grid > :not(.cone)', 'zoom'],
-    ['.paper', 'up'], ['.sub-title', 'left'], ['.about-row > *', 'up'],
+    ['.paper', 'up'], ['.award-main > *', 'left'], ['.award-cert', 'right'],
+    ['.sub-title', 'left'], ['.about-row > *', 'up'],
   ];
 
   const titleMs = page => Math.min(page.querySelectorAll('.page-title .ch').length, 14) * 30 + 120;
