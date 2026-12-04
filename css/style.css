@@ -1132,13 +1132,13 @@ img { max-width: 100%; display: block; }
 .award h3 { font-family: var(--font-display); font-size: clamp(1.6rem, 3.2vw, 2.4rem); margin: 0 0 .3em; }
 .award-rank { font-family: var(--font-hand); font-size: 2rem; color: var(--ink); margin: 0; }
 .award-rank b { font-size: 1.3em; }
-.award-meta { color: var(--muted); font-size: .95rem; max-width: 720px; margin-bottom: 1.4em; }
-.award-stats { display: flex; flex-wrap: wrap; gap: 12px 32px; margin-bottom: 2.2em; }
+.award-meta { color: var(--muted); font-size: .95rem; max-width: 720px; margin-bottom: 1.8em; }
+.award-stats { display: flex; flex-wrap: wrap; gap: 16px 40px; margin-bottom: 3.2em; }
 .award-stats > div { display: flex; flex-direction: column; }
 .award-stats .r-val { font-size: 1.8rem; line-height: 1.2; }
 .award-stats .r-val small { font-size: .55em; color: var(--muted); }
 .award-stats .mine .r-val { color: var(--ink); }
-.award-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2.6em; }
+.award-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 3.4em; }
 .award-cert { display: block; text-decoration: none; justify-self: center; width: min(360px, 100%); }
 .award-cert img {
   width: 100%; height: auto;
@@ -1269,7 +1269,7 @@ html.tx .page.in .divider-title .ch {
   .topnav { padding: 0 8px; justify-content: center; }
   .topnav-name { display: none; }
   .topnav-links { gap: 0; overflow-x: auto; scrollbar-width: none; }
-  .topnav-links a { padding: 6px 9px; font-size: .82rem; }
+  .topnav-links a { padding: 6px 6px; font-size: .8rem; }
   .snn-levels { gap: 4px; }
   .snn-level { padding: 3px; }
   .snn-level .note { white-space: nowrap; font-size: 1.2rem; }
